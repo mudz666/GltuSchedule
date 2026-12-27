@@ -36,3 +36,5 @@ signing.properties
 *.bak
 *.orig
 *.rej
+
+/dist/

@@ -4,7 +4,7 @@
 
 [Android 安装](#android-安装) · [macOS 界面与配对](#macos-课表) · [构建与联调](docs/sync/README.md) · [鸿蒙版](https://github.com/LTYksa/GltuSchedule-HarmonyOS)
 
-Android 0.15.0 · macOS 测试版 · 作者 **木下葵、mudz666**
+Android 0.16.0 · macOS 0.16.0 测试版 · 作者 **木下葵、mudz666**
 
 > Android 端内置学校的 13 节作息时间表、
 > 房号→教学楼映射（旅勤楼/旅思楼/旅博楼/旅齐楼）、WebVPN 与 6 个校内教务入口、
@@ -52,7 +52,7 @@ Mac 端支持 **macOS 14 及以上**。启动后常驻菜单栏，默认隐藏 D
 
 ### 首次配对
 
-1. 使用[本仓库源码构建两端应用](docs/sync/README.md)。如果已安装的 Android 版本没有「扫码配对」，请先更新到包含同步功能的版本。
+1. 从[最新 Release](https://github.com/mudz666/GltuSchedule-Android/releases/latest) 下载 APK 和通用版 DMG。打开 DMG，将 **GltuSchedule** 拖到 **Applications（应用程序）**，再从应用程序启动。Mac 测试版使用临时签名，未经 Apple 公证，系统可能阻止启动。也可[从源码构建](docs/sync/README.md)。
 2. 让手机和 Mac 接入允许设备互访的同一局域网。在 Mac 菜单栏选择「扫码连接手机」→「生成配对码」。
 3. 在 Android 课表的「设置」中点「扫码配对」，两分钟内扫描二维码。完成后在 Mac 查看上次同步时间。
 4. 在 Mac 桌面右键选择「编辑小组件」，搜索「桂旅课表」。小号显示当前或下一节课，中号显示今日安排，大号显示本周课表。
@@ -215,9 +215,9 @@ App 会把那天**当成被补的那一天**来显示课程 —— 连**周次**
 
 ### 自动发布
 
-在 `app-android/app/build.gradle.kts` 同时递增 `versionName`（如 `0.15.1`）和 `versionCode`，推送到 `main` 后自动运行单元测试、构建、签名并发布对应版本。普通代码提交不会发布。
+在 `app-android/app/build.gradle.kts` 同时递增 `versionName`（如 `0.16.1`）和 `versionCode`，推送到 `main` 后，GitHub Actions 并行测试并构建 Android 和 macOS。Mac 主应用和组件沿用同一版本号。两端均通过验证后，自动发布 APK、通用版 DMG 和 `SHA256SUMS`。普通代码提交不会发布。
 
-也可在 [Android Release](https://github.com/mudz666/GltuSchedule-Android/actions/workflows/android-release.yml) 选择 **Run workflow**，使用 `main` 分支手动运行。已有同名 Release 时保留原附件，本次构建可在运行页面的 Artifacts 中下载，保留 14 天。
+也可在 [Android + macOS Release](https://github.com/mudz666/GltuSchedule-Android/actions/workflows/android-release.yml) 选择 **Run workflow**，使用 `main` 分支手动运行。已有同名 Release 时保留原附件，本次构建可在运行页面的 Artifacts 中下载，保留 14 天。
 
 ### ⚙️ 安装后建议设置
 

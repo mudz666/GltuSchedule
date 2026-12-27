@@ -4,7 +4,7 @@
 
 ## 首次使用
 
-1. 将 GltuSchedule.app 放入「应用程序」后打开。菜单栏出现「▦ 课表」。允许系统通知和本地网络访问。登录项可在「设备同步」里管理。
+1. 从 [GitHub Releases](https://github.com/mudz666/GltuSchedule-Android/releases/latest) 下载 macOS 通用版 DMG，打开后将 GltuSchedule 拖入 Applications，再从「应用程序」启动。测试版未经 Apple 公证，系统可能阻止打开。菜单栏出现「▦ 课表」。允许系统通知和本地网络访问。登录项可在「设备同步」里管理。
 2. 点击菜单栏的「扫码连接手机」，选择「生成配对码」。二维码仅限两分钟内一次使用，重新配对会取代原设备。
 3. Android 端安装同一构建的调试 APK，在「设置 → 扫码配对」允许相机权限，用手机扫描 Mac 上的二维码。检查两端同步状态。若原应用签名不同，Android 会拒绝覆盖安装，请先备份课表并使用相同签名构建，避免丢失本地记录。
 4. 打开 Mac 菜单栏的「完整课表」。从侧栏查看周课表、月视图、课程和考试，点卡片可覆盖单项提醒。提前分钟数可填写 `1440,60`，`-1` 关闭，清空后恢复继承。
@@ -21,6 +21,16 @@
 ```
 
 Mac 产物在 `app-macos/build/Build/Products/Debug/`，APK 在 `app-android/app/build/outputs/apk/debug/`。使用本地临时签名时，若扩展未出现在组件库或无法共享数据，在 Xcode 为两个目标选择相同的开发团队，启用有效的 App Groups 签名，并确保两个 entitlements 与 Cache.shared 使用相同的组。分发到其他 Mac 前需要适用的签名和公证。
+
+## 本地复现 DMG 构建
+
+从仓库根目录执行以下命令。脚本将测试应用、构建 Intel 和 Apple 芯片通用版、验证应用与组件的版本和签名，再只读挂载 DMG 检查安装快捷方式。产物位于 `dist/`。
+
+```bash
+python3 -m venv build/dmg-tools
+build/dmg-tools/bin/pip install dmgbuild==1.6.5 ds_store==1.3.1 mac_alias==2.2.2
+PATH="$PWD/build/dmg-tools/bin:$PATH" VERSION=0.16.0 CODE=16 bash .github/build-macos.sh
+```
 
 ## 协议 v1
 
