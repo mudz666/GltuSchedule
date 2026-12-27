@@ -1,23 +1,16 @@
-# GltuSchedule · 安卓版
+# GltuSchedule · 桂旅课表
 
-> ## 🎓 专为 **桂林旅游学院（GLTU）** 同学做的课程表 Android 客户端
-> **版本 0.15.0** · 作者 **木下葵、mudz666**
+为桂林旅游学院（GLTU）同学开发的课表应用。在 **Android** 上导入和管理课表，在 **Mac** 上查看课程、考试和提醒。两端通过局域网同步，手机离线时，Mac 仍可使用上次同步的整学期安排。
 
-> 📱 **鸿蒙版已发布** → **[GltuSchedule-HarmonyOS](https://github.com/LTYksa/GltuSchedule-HarmonyOS)**
-> （纯血鸿蒙 HarmonyOS NEXT 原生重写，ArkTS + ArkUI）
+[Android 安装](#android-安装) · [macOS 界面与配对](#macos-课表) · [构建与联调](docs/sync/README.md) · [鸿蒙版](https://github.com/LTYksa/GltuSchedule-HarmonyOS)
 
-GltuSchedule 是一个**全程本地运行**的课程表 App，围绕桂林旅游学院教务系统的真实页面结构开发：
-一键导入本校课表、按课程自动配色、中国大陆法定节假日自动屏蔽、桌面小部件、
-上课前系统通知提醒、一键同步到手机日历。
+Android 0.15.0 · macOS 测试版 · 作者 **木下葵、mudz666**
 
-**没有服务器、没有账号体系、没有埋点。** 所有数据只存在你自己的手机里（Room 本地数据库），
-课表导入靠 App 内置浏览器登录**桂林旅游学院教务系统**后直接解析页面，不经过任何第三方。
-
-> 因为是为 GLTU 定制，它内置了本校专属的细节：13 个小节的作息时间表、
+> Android 端内置学校的 13 节作息时间表、
 > 房号→教学楼映射（旅勤楼/旅思楼/旅博楼/旅齐楼）、WebVPN 与 6 个校内教务入口、
 > 以及正方教务查询和通用网页课表解析器。
 
-## 课表预览
+## Android 课表预览
 
 | 自定义壁纸与悬浮导航 · 实机截图 | 切换周次与查看课程 · 动效演示 |
 | :---: | :---: |
@@ -31,7 +24,44 @@ GltuSchedule 是一个**全程本地运行**的课程表 App，围绕桂林旅�
 | :---: | :---: |
 | <img src="docs/screenshots/web-import.jpg" width="280" alt="在内置浏览器中选择学年和学期，查询后点「预览课表」"> | <img src="docs/screenshots/settings.jpg" width="280" alt="设置页可调整学期与周次、课表外观、假期与调休、课程提醒和日历同步"> |
 
-## 🆕 功能更新
+## macOS 课表
+
+Mac 端支持 **macOS 14 及以上**。启动后常驻菜单栏，默认隐藏 Dock 图标。点击菜单栏的「课表」即可切换日期、查看课程进度或打开完整课表。关闭主窗口后仍可接收同步和提醒。
+
+### 周课表与考试
+
+![Mac 周课表按星期列出课程、上课时间与地点，考试与课程重叠时显示冲突提示](docs/screenshots/macos-week.png)
+
+选择「今天」「周课表」或「月视图」查看不同时段的安排。点击卡片查看详情，也可以为单门课设置多次提醒。考试与课程撞期时，课表保留两项，菜单栏和桌面小组件优先显示考试，只暂停当次冲突课程的提醒。
+
+### 今天与考试安排
+
+| 今日进度 | 考试安排 |
+| :---: | :---: |
+| ![今天页面展示课程进度条、剩余时间和考试冲突](docs/screenshots/macos-today.png) | ![考试时间、考场、座位和倒计时](docs/screenshots/macos-exams.png) |
+| 查看当前课程剩余时间和当天安排。红色文字标出考试与课程的冲突。 | 查看考场、座位和倒计时。考试改期后，无法确认是否为同一场时会询问是否沿用原提醒。 |
+
+### 菜单栏、桌面小组件与通知
+
+| 外观与菜单栏 | 通知设置 |
+| :---: | :---: |
+| ![按课程状态调整菜单栏字段顺序及桌面组件设置](docs/screenshots/macos-appearance.png) | ![通知设置可分别指定课前和考前提醒时间、内容及每日安排](docs/screenshots/macos-notifications.png) |
+| 为课前、上课中、课间、今日结束和全天无课分别设置显示内容，拖动字段即可排序。 | 可单独开启上课、下课、课表变动和每日预告，通知正文可插入课程名称、时间和地点。 |
+
+以上截图来自运行中的 macOS 测试版，使用虚构的课程、考场和座位数据。
+
+### 首次配对
+
+1. 使用[本仓库源码构建两端应用](docs/sync/README.md)。如果已安装的 Android 版本没有「扫码配对」，请先更新到包含同步功能的版本。
+2. 让手机和 Mac 接入允许设备互访的同一局域网。在 Mac 菜单栏选择「扫码连接手机」→「生成配对码」。
+3. 在 Android 课表的「设置」中点「扫码配对」，两分钟内扫描二维码。完成后在 Mac 查看上次同步时间。
+4. 在 Mac 桌面右键选择「编辑小组件」，搜索「桂旅课表」。小号显示当前或下一节课，中号显示今日安排，大号显示本周课表。
+
+**更新课表**　课程和考试由手机管理。打开手机应用或在前台修改课表时会尝试同步。在 Mac 上点击「同步」时，请保持手机应用打开。若校园网络隔离了设备，可换用允许互访的网络。
+
+**设置提醒**　Mac 默认沿用手机提醒设置，本机修改过的规则会保留。例如，在考试详情中填写 `1440,60`，即可提前一天和一小时各提醒一次。可在「通知」里设置免打扰时段。
+
+## 🆕 Android 功能更新
 
 - **校园生活**　关联学校账号后，在「校园生活」查看考试时间和考场，按学期查询成绩，核对已获学分与培养方案。
 - **今日页面**　点底部导航的「今日」，就能一起查看当天的课程和考试。考试条目还会显示已录入的座位号。
@@ -46,6 +76,7 @@ GltuSchedule 是一个**全程本地运行**的课程表 App，围绕桂林旅�
 | 平台 | 状态 |
 |---|---|
 | **Android** | ✅ **本仓库**（Android 8.0 / API 26 及以上） |
+| **macOS** | [原生测试版](app-macos/) · macOS 14 及以上，支持 Intel 和 Apple 芯片 |
 | **HarmonyOS** | ✅ **已完成** → [GltuSchedule-HarmonyOS](https://github.com/LTYksa/GltuSchedule-HarmonyOS) |
 | iOS | ⏳ 后续适配 |
 | 其他 | ⏳ 后续适配 |
@@ -165,13 +196,15 @@ App 会把那天**当成被补的那一天**来显示课程 —— 连**周次**
 
 ### 隐私
 
-- 全程本地：Room 数据库 + SharedPreferences，**没有自建后端**
+- Android 使用 Room 和 SharedPreferences 保存本地数据。同步不需要额外注册账号，也不经过自建云端服务。
+- 配对后，手机通过加密连接向 Mac 发送课程、教师、教室、节次、实际日期、考试安排（包括考场和座位）及相关提醒设置。同步内容不含教务密码、登录凭据、成绩或学分记录。
+- 配对二维码仅供本人使用，请勿分享。解除配对可停止后续同步，Mac 上已保存的课表仍可离线查看。
 - 不申请存储权限（壁纸复制到应用私有目录）
-- 联网用于登录学校教务、查询校园生活数据和同步节假日。调试摘要由用户手动复制。
+- 联网用途包括登录学校教务、查询校园生活数据、同步节假日和局域网配对。调试摘要由用户手动复制。
 
 ---
 
-## 📱 安装（Android）
+## Android 安装
 
 > 📱 **鸿蒙用户**：请到 **[GltuSchedule-HarmonyOS](https://github.com/LTYksa/GltuSchedule-HarmonyOS)**
 > 下载 `.app` 安装包。iPhone 用户请等后续适配。
@@ -197,6 +230,12 @@ App 会把那天**当成被补的那一天**来显示课程 —— 连**周次**
 
 ## 🔨 从源码构建
 
+### macOS
+
+在 Xcode 中打开 [GltuSchedule.xcodeproj](app-macos/GltuSchedule.xcodeproj)，选择 `GltuSchedule` 和本机 Mac 运行。主应用与 WidgetKit 扩展需使用相同的 App Group。签名配置、构建命令和真机验收步骤见[同步与构建指南](docs/sync/README.md)。
+
+### Android
+
 ```bash
 git clone https://github.com/<你的用户名>/GltuSchedule-Android.git
 cd GltuSchedule-Android/app-android
@@ -213,6 +252,10 @@ cd GltuSchedule-Android/app-android
 
 ## 🧱 技术栈
 
+Mac 端采用 SwiftUI、SwiftData、WidgetKit 和 UserNotifications。两端通过 Bonjour / Android NSD 发现设备，使用加密 WebSocket 传送[整学期数据](docs/sync/snapshot.json)。
+
+### Android
+
 | 项 | 版本 |
 |---|---|
 | 语言 | Kotlin 2.0.21 |
@@ -228,8 +271,13 @@ cd GltuSchedule-Android/app-android
 
 ```
 GltuSchedule-Android/
+├── app-macos/                      ← macOS 原生工程
+│   ├── GltuSchedule/               主窗口、菜单栏、配对和通知
+│   ├── ScheduleCore/               课表模型、考试冲突与提醒规则
+│   ├── ScheduleWidgets/            桌面小组件
+│   └── Tests/                      XCTest
 ├── app-android/                    ← Android 工程（Android Studio 打开这个目录）
-│   └── app/src/main/java/com/gltu/schedule/
+│   └── app/src/main/java/com/ltyksa/gltuschedule/
 │       ├── AppInfo.kt              应用信息（版本 / 作者 / 仓库地址）
 │       ├── GltuScheduleApp.kt      Application：启动时同步节假日、排提醒、注册每日维护
 │       ├── MainActivity.kt         单 Activity 入口
@@ -242,6 +290,7 @@ GltuSchedule-Android/
 │       ├── notification/           上课提醒调度（AlarmManager）+ 每日后台维护
 │       ├── repository/             MVVM 仓库层
 │       ├── share/                  课表分享码
+│       ├── sync/                   扫码配对、局域网连接和课表快照
 │       ├── ui/                     Compose 界面（课表 / 设置 / 编辑 / 导入 / 分享 / 通用组件）
 │       └── widget/                 桌面小部件（三种规格）
 └── docs/                           功能说明、构建指南、教务系统调研、参考图
@@ -253,6 +302,8 @@ GltuSchedule-Android/
 
 | 测试类 | 数量 | 覆盖 |
 |---|---|---|
+| `AgendaTests` | 7 | Mac 端课表校验、考试冲突、改期、免打扰与跨端样例 |
+| `MacSyncTest` | 2 | Android 配对码校验和跨端样例 |
 | `CampusTest` | 18 | 同步差异、手动课、考试时间、成绩分页、学分去重、调试脱敏 |
 | `WebTimetableParserTest` | 8 | 教务系统多页面结构解析、复杂周次展开、一格两卡、失败诊断 |
 | `HolidaySyncTest` | 14 | 中国大陆节假日解析、区间合并、补班日识别、自动同步时机 |
@@ -277,7 +328,7 @@ cd app-android && ./gradlew testDebugUnitTest
 - **GltuSchedule 是为桂林旅游学院（GLTU）同学做的第三方非官方客户端**，
   与桂林旅游学院及教务系统厂商**无任何关系**，也不是学校官方发布。
 - 课表导入功能通过**内嵌浏览器登录学校教务系统**实现，账号密码只在你手机与学校服务器之间传输，
-  本 App 不保存密码、不上传任何数据。
+  与 Mac 同步时不会发送教务登录凭据。
 - 教务系统页面结构可能随学校升级而变化，届时导入可能失效，需要更新解析规则。
 - **作息时间、校历、节假日信息均来自公开渠道，仅供参考，请以学校正式通知为准。**
 - 本软件按「现状」提供，使用造成的一切后果由使用者自行承担。
