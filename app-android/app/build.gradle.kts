@@ -107,6 +107,7 @@ dependencies {
 
     // 网络与解析（课表导入：OkHttp 联网 + Jsoup 解析 HTML）
     implementation(libs.okhttp)
+    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
     implementation(libs.jsoup)
     implementation(libs.shizuku.api)
     implementation(libs.shizuku.provider)

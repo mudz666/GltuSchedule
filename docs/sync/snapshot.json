@@ -1,0 +1,10 @@
+{
+  "version": 1, "type": "snapshot",
+  "sourceId": "12345678-1234-1234-1234-123456789abc",
+  "revision": 1, "timeZone": "Asia/Shanghai",
+  "termId": "2026-09-07", "monday": 1788710400, "tomorrow": 1200,
+  "events": [
+    {"key":"c17","title":"高等数学","room":"A302","exam":false,"start":1788746400,"end":1788752400,"minutes":15,"teacher":"陈老师","slot":"3–4","weeks":"1-16周"},
+    {"key":"e12","title":"英语","room":"B201","seat":"12","exam":true,"start":1788748200,"end":1788755400,"term":"2026秋","minutes":30}
+  ]
+}

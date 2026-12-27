@@ -98,6 +98,7 @@ internal fun SettingsScreen(schedule: ScheduleViewModel, open: (SettingsPage) ->
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         Text("设置", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
+        com.ltyksa.gltuschedule.sync.PairMac()
         SettingsHeading("课表")
         SettingsGroup {
             PageRow(SettingsPage.COURSES, open)

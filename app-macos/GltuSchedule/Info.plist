@@ -1,0 +1,6 @@
+<plist version="1.0"><dict>
+<key>LSUIElement</key><true/>
+<key>NSLocalNetworkUsageDescription</key><string>在局域网接收已配对手机的课表和考试安排。</string>
+<key>NSBonjourServices</key><array><string>_gltuschedule._tcp</string></array>
+<key>CFBundleDisplayName</key><string>桂旅课表</string>
+</dict></plist>

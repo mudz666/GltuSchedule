@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		058E90F98CFBADC844E14110 /* Agenda.swift in Sources */ = {isa = PBXBuildFile; fileRef = C745E68B9FA3F557E96003C9 /* Agenda.swift */; };
+		0E016B9FF63997F5942CFFE1 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCAFEF79B35E9B92AC220FAA /* Settings.swift */; };
+		1C7815563CC248CE0C3A352E /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E37CDEE17D75F59C102E699 /* Reminders.swift */; };
+		2556878D1D5161012EAB7497 /* AgendaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E53BDCE31D1240535944AC3 /* AgendaTests.swift */; };
+		2AF69499B900E39A08D0EA74 /* Agenda.swift in Sources */ = {isa = PBXBuildFile; fileRef = C745E68B9FA3F557E96003C9 /* Agenda.swift */; };
+		5124DBB2A6FC4685CA15A4F8 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B8C6A459CFD647E674F3AD3A /* Cocoa.framework */; };
+		5CB60925C663B5185E1AC43F /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79EB502A1860EBE9C5D5D78A /* Store.swift */; };
+		616CE2D8D8EEECF71D7316C8 /* ScheduleWidgets.appex in Embed Extensions */ = {isa = PBXBuildFile; fileRef = 229878D1C9FFB81315764CF6 /* ScheduleWidgets.appex */; };
+		633E33C537811D457F1EC552 /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E37CDEE17D75F59C102E699 /* Reminders.swift */; };
+		66D558A444411DEA81B5D8EF /* Receiver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98AD5A366AD0A479D960DEE6 /* Receiver.swift */; };
+		81D07D2579EC1F69F63EA379 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = E02FA56AD8EAA3680401BF9E /* App.swift */; };
+		A9FCA53697A14FEA4595682A /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B8C6A459CFD647E674F3AD3A /* Cocoa.framework */; };
+		C30C8CB5707C15D90D3D3B85 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B8C6A459CFD647E674F3AD3A /* Cocoa.framework */; };
+		DA50AF8973A3B9D2596C8FCF /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E37CDEE17D75F59C102E699 /* Reminders.swift */; };
+		EE67670A498C6CAB9EA74CCA /* Agenda.swift in Sources */ = {isa = PBXBuildFile; fileRef = C745E68B9FA3F557E96003C9 /* Agenda.swift */; };
+		FF9CA0FB82FF511F748366F3 /* Widget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D94F728B633A331571F9DF5 /* Widget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6E472FC389D1A2A8FD904BE3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 136C317496264DA1DF6763FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C7D43C6CE47C3350143E1F0B;
+			remoteInfo = ScheduleWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ED89B8CA2D8E0CA445E6EFF2 /* Embed Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				616CE2D8D8EEECF71D7316C8 /* ScheduleWidgets.appex in Embed Extensions */,
+			);
+			name = "Embed Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		214630FE6B00B73FD8145FD4 /* ScheduleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScheduleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		229878D1C9FFB81315764CF6 /* ScheduleWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScheduleWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BFDF2BD47C7955A4E3E5D6B /* GltuSchedule.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GltuSchedule.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D94F728B633A331571F9DF5 /* Widget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Widget.swift; sourceTree = "<group>"; };
+		4E53BDCE31D1240535944AC3 /* AgendaTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AgendaTests.swift; sourceTree = "<group>"; };
+		6E37CDEE17D75F59C102E699 /* Reminders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		79EB502A1860EBE9C5D5D78A /* Store.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		98AD5A366AD0A479D960DEE6 /* Receiver.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Receiver.swift; sourceTree = "<group>"; };
+		B8C6A459CFD647E674F3AD3A /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		C745E68B9FA3F557E96003C9 /* Agenda.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Agenda.swift; sourceTree = "<group>"; };
+		CCAFEF79B35E9B92AC220FAA /* Settings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		E02FA56AD8EAA3680401BF9E /* App.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9A553ADD9B03A740626DE235 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5124DBB2A6FC4685CA15A4F8 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D975E5AEEC8FE69208A182AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C30C8CB5707C15D90D3D3B85 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEEFD03CA2ADD89C47E071D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9FCA53697A14FEA4595682A /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4DFE55221993F004327EB3BC = {
+			isa = PBXGroup;
+			children = (
+				D8E6C9AF96A99E4778E10C3C /* Products */,
+				894854A875A5DFD553A64305 /* Frameworks */,
+				F228079756411B16C9CB8F73 /* ScheduleCore */,
+				9E307C39FE47B109EA631B06 /* GltuSchedule */,
+				D708796FAAF8D4330631291C /* ScheduleWidgets */,
+				7BC8FBB6A3E94DD3A28977E7 /* Tests */,
+			);
+			sourceTree = "<group>";
+		};
+		7BC8FBB6A3E94DD3A28977E7 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				4E53BDCE31D1240535944AC3 /* AgendaTests.swift */,
+			);
+			name = Tests;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		894854A875A5DFD553A64305 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D9A457C9E40CECD0BAEF0C96 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9E307C39FE47B109EA631B06 /* GltuSchedule */ = {
+			isa = PBXGroup;
+			children = (
+				E02FA56AD8EAA3680401BF9E /* App.swift */,
+				98AD5A366AD0A479D960DEE6 /* Receiver.swift */,
+				CCAFEF79B35E9B92AC220FAA /* Settings.swift */,
+				79EB502A1860EBE9C5D5D78A /* Store.swift */,
+			);
+			name = GltuSchedule;
+			path = GltuSchedule;
+			sourceTree = "<group>";
+		};
+		D708796FAAF8D4330631291C /* ScheduleWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				4D94F728B633A331571F9DF5 /* Widget.swift */,
+			);
+			name = ScheduleWidgets;
+			path = ScheduleWidgets;
+			sourceTree = "<group>";
+		};
+		D8E6C9AF96A99E4778E10C3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4BFDF2BD47C7955A4E3E5D6B /* GltuSchedule.app */,
+				229878D1C9FFB81315764CF6 /* ScheduleWidgets.appex */,
+				214630FE6B00B73FD8145FD4 /* ScheduleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D9A457C9E40CECD0BAEF0C96 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				B8C6A459CFD647E674F3AD3A /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		F228079756411B16C9CB8F73 /* ScheduleCore */ = {
+			isa = PBXGroup;
+			children = (
+				C745E68B9FA3F557E96003C9 /* Agenda.swift */,
+				6E37CDEE17D75F59C102E699 /* Reminders.swift */,
+			);
+			name = ScheduleCore;
+			path = ScheduleCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08A4E9825518247A2F2DAB51 /* ScheduleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4003F3FE13B8E0DB76BD2DF /* Build configuration list for PBXNativeTarget "ScheduleTests" */;
+			buildPhases = (
+				06B1F6B8F9C49D658FE6B0B7 /* Sources */,
+				9A553ADD9B03A740626DE235 /* Frameworks */,
+				BCD553756D48978015E48575 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScheduleTests;
+			productName = ScheduleTests;
+			productReference = 214630FE6B00B73FD8145FD4 /* ScheduleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2C00DD556F18BA9101C321B8 /* GltuSchedule */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA8BC7B1569DB0D5A4E4425E /* Build configuration list for PBXNativeTarget "GltuSchedule" */;
+			buildPhases = (
+				4D583BD0866B1467CBA731D5 /* Sources */,
+				FEEFD03CA2ADD89C47E071D6 /* Frameworks */,
+				0FAD4C1CCF8149FE7319AD84 /* Resources */,
+				ED89B8CA2D8E0CA445E6EFF2 /* Embed Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E82E0CF1541088F856A83745 /* PBXTargetDependency */,
+			);
+			name = GltuSchedule;
+			productName = GltuSchedule;
+			productReference = 4BFDF2BD47C7955A4E3E5D6B /* GltuSchedule.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C7D43C6CE47C3350143E1F0B /* ScheduleWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA3419E270762A9D8C1F53CC /* Build configuration list for PBXNativeTarget "ScheduleWidgets" */;
+			buildPhases = (
+				36A2F32B4F49ED2133562322 /* Sources */,
+				D975E5AEEC8FE69208A182AF /* Frameworks */,
+				AD1E61A5F6F320FE81C4117B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScheduleWidgets;
+			productName = ScheduleWidgets;
+			productReference = 229878D1C9FFB81315764CF6 /* ScheduleWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		136C317496264DA1DF6763FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 0F97F1AB34EA968CC93FFD66 /* Build configuration list for PBXProject "GltuSchedule" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4DFE55221993F004327EB3BC;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D8E6C9AF96A99E4778E10C3C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2C00DD556F18BA9101C321B8 /* GltuSchedule */,
+				C7D43C6CE47C3350143E1F0B /* ScheduleWidgets */,
+				08A4E9825518247A2F2DAB51 /* ScheduleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0FAD4C1CCF8149FE7319AD84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD1E61A5F6F320FE81C4117B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCD553756D48978015E48575 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06B1F6B8F9C49D658FE6B0B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AF69499B900E39A08D0EA74 /* Agenda.swift in Sources */,
+				633E33C537811D457F1EC552 /* Reminders.swift in Sources */,
+				2556878D1D5161012EAB7497 /* AgendaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36A2F32B4F49ED2133562322 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				058E90F98CFBADC844E14110 /* Agenda.swift in Sources */,
+				DA50AF8973A3B9D2596C8FCF /* Reminders.swift in Sources */,
+				FF9CA0FB82FF511F748366F3 /* Widget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D583BD0866B1467CBA731D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE67670A498C6CAB9EA74CCA /* Agenda.swift in Sources */,
+				1C7815563CC248CE0C3A352E /* Reminders.swift in Sources */,
+				81D07D2579EC1F69F63EA379 /* App.swift in Sources */,
+				66D558A444411DEA81B5D8EF /* Receiver.swift in Sources */,
+				0E016B9FF63997F5942CFFE1 /* Settings.swift in Sources */,
+				5CB60925C663B5185E1AC43F /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E82E0CF1541088F856A83745 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ScheduleWidgets;
+			target = C7D43C6CE47C3350143E1F0B /* ScheduleWidgets */;
+			targetProxy = 6E472FC389D1A2A8FD904BE3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A285199ED96540FF7D880D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		243D340B04B6BB5F30AFED84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		300AEFB17DB2501C652109D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScheduleWidgets/App.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScheduleWidgets/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ltyksa.gltuschedule.mac.ScheduleWidgets;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4CFA4BD0580A92F50523E45D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GltuSchedule/App.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GltuSchedule/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ltyksa.gltuschedule.mac;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7DDAA09ECFECE07D8C2A7C7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GltuSchedule/App.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GltuSchedule/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ltyksa.gltuschedule.mac;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		991C36D25F3483874273B9A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ltyksa.gltuschedule.mac.ScheduleTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CD0780004B8841D2847858F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScheduleWidgets/App.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScheduleWidgets/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ltyksa.gltuschedule.mac.ScheduleWidgets;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D0892AB2F5185C4A64DBD6D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ltyksa.gltuschedule.mac.ScheduleTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F97F1AB34EA968CC93FFD66 /* Build configuration list for PBXProject "GltuSchedule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				243D340B04B6BB5F30AFED84 /* Debug */,
+				1A285199ED96540FF7D880D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA8BC7B1569DB0D5A4E4425E /* Build configuration list for PBXNativeTarget "GltuSchedule" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DDAA09ECFECE07D8C2A7C7B /* Release */,
+				4CFA4BD0580A92F50523E45D /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4003F3FE13B8E0DB76BD2DF /* Build configuration list for PBXNativeTarget "ScheduleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				991C36D25F3483874273B9A1 /* Release */,
+				D0892AB2F5185C4A64DBD6D0 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA3419E270762A9D8C1F53CC /* Build configuration list for PBXNativeTarget "ScheduleWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD0780004B8841D2847858F6 /* Release */,
+				300AEFB17DB2501C652109D1 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 136C317496264DA1DF6763FA /* Project object */;
+}

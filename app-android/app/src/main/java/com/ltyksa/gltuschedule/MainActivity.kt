@@ -17,6 +17,9 @@ import com.ltyksa.gltuschedule.ui.theme.AppThemeState
 import com.ltyksa.gltuschedule.ui.theme.GltuScheduleTheme
 
 class MainActivity : ComponentActivity() {
+    internal val macSync by lazy { com.ltyksa.gltuschedule.sync.MacSync(applicationContext) }
+    override fun onStart() { super.onStart(); macSync.start() }
+    override fun onStop() { macSync.stop(); super.onStop() }
 
     private val notificationPermissionLauncher =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { /* 结果无需处理 */ }
